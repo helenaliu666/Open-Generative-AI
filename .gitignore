@@ -36,3 +36,6 @@ out/
 .env
 .env.*
 !.env.example
+
+# graphify generated knowledge-graph outputs
+graphify-out/
